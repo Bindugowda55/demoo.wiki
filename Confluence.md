@@ -3,8 +3,6 @@
 
 ![confluence-vector-logo-1](https://github.com/user-attachments/assets/89d7a5af-04b1-4653-8f8a-7907c06bbfd9)
  
-1.Nimmy
-
-2.Bindu
-
-1. gamini
+* 1. 1. 1. Nimmy
+* 1. 1. 1. Bindu
+* 1. 1. 1. gamini
